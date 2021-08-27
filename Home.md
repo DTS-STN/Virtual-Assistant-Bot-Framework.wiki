@@ -1,4 +1,12 @@
-Welcome to the Virtual-Assistant-Bot-Framework wiki!
+## Welcome
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/9325038/131076368-8c84736e-8e0e-458b-a329-beb95e4ad137.png">
+
+This wiki contains information about the back end of the Virtual Assistant Pilot project.
+
+If you would like to learn more about the project, please visit the [project description](https://alpha.service.canada.ca/projects/virtual-assistant) page on the [Service Canada Labs website](https://alpha.service.canada.ca/).
+
+## Topics within this wiki 
 
 | Topic                                                 | Description                                                  | Status         |
 | ----------------------------------------------------- | ------------------------------------------------------------ | ------------   |
