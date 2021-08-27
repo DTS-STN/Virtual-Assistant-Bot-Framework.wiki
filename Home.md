@@ -1,15 +1,16 @@
 Welcome to the Virtual-Assistant-Bot-Framework wiki!
 
-| Topic                                                 | Description                                                  | Status   |
-| ----------------------------------------------------- | ------------------------------------------------------------ | -------- |
+| Topic                                                 | Description                                                  | Status         |
+| ----------------------------------------------------- | ------------------------------------------------------------ | ------------   |
+| [Architecture](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Architecture)                     | Documents related to software architecture                   |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Design Document](./05-design-docs)                   | Documents related to engineering design                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Onboarding](./02-onboarding)                         | Documents related to new developer onboarding                |![draft status](https://img.shields.io/badge/Status-Draft-red)
 | [Team](./01-team)                                     | Documents related to team structure                          | ![draft status](https://img.shields.io/badge/Status-Draft-red)|
-| [Onboarding](./02-onboarding)                         | Documents related to new developer onboarding                ||
-| [Development Process](./03-development-process)       | Documents related to software development process            ||
-| [Architecture](./04-architecture)                     | Documents related to software architecture                   ||
-| [Design Docs](./05-design-docs)                       | Documents related to engineering design documents            ||
-| [Code Review Process](./06-code-review-process)       | Documents related to code review process, definition of ready/done ||
-| [Delivery Metrics](./07-delivery-metrics)             | Documents release to each Sprint delivery metrics            ||
-| [Release and Deployment](./08-release-and-deployment) | Documents related to release and deployment                  ||
+| [Release and Deployment](./08-release-and-deployment) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Useful links](./08-release-and-deployment) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Development Process](./03-development-process)       | Documents related to software development process            |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Code Review Process](./06-code-review-process)       | Documents related to code review process, definition of ready/done |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+
 
 ## Repositories
 
