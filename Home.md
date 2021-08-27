@@ -18,7 +18,7 @@ If you would like to learn more about the project, please visit the [project des
 | [Useful links](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Useful-Links) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
 
 
-## Repositories
+## Related Repositories
 
 | Repository Name | Repository Link 🔗                        | Repository Description        |
 | --------------- | ----------------------------------------- | ----------------------------- |
