@@ -40,27 +40,13 @@ Onboarding resources:
   * gotemplate-syntax
   * Prettier Code formatter
 
-### Install npm
-
-* In a new terminal, run the command `npm install -g ts-node`
-* Once the installation is complete, you can now run `npm run start:dev` to launch the bot framework locally.
-
 ### Sync with Github
 
 * To begin, ensure Git is installed on your machine.  See [here](https://github.com/git-guides/install-git) for an installation guide.
 * Ensure your github account has access to the [repository](https://github.com/DTS-STN).  If you don't have access, reach out to your manager to have your access configured.
 * Open a new terminal within VSCode, navigate to a folder you want the repo to be placed in (using cd / mkdir) and run the command `git clone https://github.com/DTS-STN/ei-callback-bot`
 
-### Add the .env file into your repo
-
-* The .env file contains ms azure keys required for setting up the chatbot
-* The .env file will be provided to you separately by another dev, it is required to run the bot framework locally
-
-## Installation - Bot
-
-Follow these steps to get started.
-
-### Clone the repository
+### Clone the Bot repository
 
 ```bash
 git clone https://github.com/DTS-STN/oas-unblock-bot
@@ -95,15 +81,20 @@ Workspaces:
 
 - Server - `make local-server-workspace`
 
-### Running the project with npm
+### .env setup
+* The .env file contains ms azure keys required for setting up the chatbot
+* The .env file will be provided to you separately by another dev, it is required to run the bot framework locally
 
 - Add a `.env` file to the directory root
 - `cp config/.env.example /.env`
 - Update `/.env` with variables provided by existing dev.
+
+### Running the project with npm
+
 - Install modules
 
   ```bash
-  npm install
+  npm install && npm install -g ts-node
   ```
 
 - Start the bot
