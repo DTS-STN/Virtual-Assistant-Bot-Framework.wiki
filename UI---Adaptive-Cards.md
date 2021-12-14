@@ -76,45 +76,45 @@ await adaptiveCard(stepContext, TextBlock(dialogMsg));
 
 ```vue
 <!-- Attachments -->
-      <div class="attachment" v-if="attachments">
+<div class="attachment" v-if="attachments">
 
-        <!-- Display nodes of body object -->
-        <div
-          v-for="(attachment, index) in attachments[0].content.body"
-          :key="index"
-        >
-          <span v-if="attachment.type === 'TextBlock'">
-            {{ attachment.text }}
-          </span>
+  <!-- Display nodes of body object -->
+  <div
+    v-for="(attachment, index) in attachments[0].content.body"
+    :key="index"
+  >
+    <span v-if="attachment.type === 'TextBlock'">
+      {{ attachment.text }}
+    </span>
 
-          <img
-            v-if="attachment.type === 'Image'"
-            :src="icons[chequeIcon]"
-            :alt="attachment.altText"
-          />
+    <img
+      v-if="attachment.type === 'Image'"
+      :src="icons[chequeIcon]"
+      :alt="attachment.altText"
+    />
 
-          <span v-if="attachment.type === 'FactSet'">
-            <ul class="factSet">
-              <li v-for="(fact, index) in attachment.facts" :key="index">
-                {{ fact.value }}
-              </li>
-            </ul>
-          </span>
-        </div>
+    <span v-if="attachment.type === 'FactSet'">
+      <ul class="factSet">
+        <li v-for="(fact, index) in attachment.facts" :key="index">
+          {{ fact.value }}
+        </li>
+      </ul>
+    </span>
+  </div>
 
-        <!-- Display nodes of actions object -->
-        <div
-          v-for="(action, index) in attachments[0].content.actions"
-          :key="index"
-        >
-          <a
-            v-if="action.type === 'Action.OpenUrl'"
-            :href="action.url"
-            style="text-decoration: underline; color: blue"
-          >
-            {{ action.title }}
-          </a>
-        </div>
+  <!-- Display nodes of actions object -->
+  <div
+    v-for="(action, index) in attachments[0].content.actions"
+    :key="index"
+  >
+    <a
+      v-if="action.type === 'Action.OpenUrl'"
+      :href="action.url"
+      style="text-decoration: underline; color: blue"
+    >
+      {{ action.title }}
+    </a>
+  </div>
 
-      </div>
+</div>
 ```
