@@ -32,8 +32,7 @@ The Azure Bot resource is an update from the Web App Bot/Bot Channels Registrati
 
 #### Test Bot on Dev
 
-
-## Key vault
+### Key vault
 
 [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
