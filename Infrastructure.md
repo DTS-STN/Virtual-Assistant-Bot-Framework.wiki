@@ -1,30 +1,10 @@
 
-# Azure
+# Azure Bot Services
 
-## Introduction
-
-Azure is a cloud-computing platform used for hosting and deployment of various services included app services, bot services, lanugage understanding, and many more. Azure uses Resource Groups as a main concept for provisioning user, roles, and resources within a dedicated 'bucket'.
-
-## Ownership
-
-Azure is maintained by Digital Platform Services.
-
-Main contacts:
-
-- Eric Dube
-- Ben Larabie
-
-The DEDC Subcription admins:
-
-- Farwa
-- Bing
-
-## Getting started
+## Development Environments
 
 - Ensure access to Azure via SSO
 - Ensure access to `virtual-assistant-dev` group (can be provided by any Admin)
-
-## Concepts
 
 ### Resource groups
 
@@ -42,7 +22,7 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
-### Azure Bot
+### Azure Bot service
 
 *Note: Please allow 30 minutes for changes to bot settings to be reflected in all regions.*
 
