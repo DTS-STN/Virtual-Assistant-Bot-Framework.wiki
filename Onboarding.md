@@ -43,7 +43,7 @@ Onboarding resources:
 ### Install npm
 
 * In a new terminal, run the command `npm install -g ts-node`
-*Once the installation is complete, you can now run `npm run start:dev` to launch the bot framework locally.
+* Once the installation is complete, you can now run `npm run start:dev` to launch the bot framework locally.
 
 ### Sync with Github
 
@@ -55,6 +55,62 @@ Onboarding resources:
 
 * The .env file contains ms azure keys required for setting up the chatbot
 * The .env file will be provided to you separately by another dev, it is required to run the bot framework locally
+
+## Installation
+
+Follow these steps to get started.
+
+- Clone the repository
+
+```bash
+git clone https://github.com/DTS-STN/oas-unblock-bot
+```
+
+or
+
+```back
+git clone git@github.com:DTS-STN/oas-callback-bot.git
+```
+
+### Running the project with docker
+
+1. Add a `.env` file to `root`
+
+- `cp .config/.env.example ./.env`
+- Update `.env` with variables provided by existing dev.
+
+To run the server
+
+```bash
+make run-local-development
+```
+
+To tear down your environment:
+
+```bash
+make close-local
+```
+
+Workspaces:
+
+- Server - `make local-server-workspace`
+
+### Running the project with npm
+
+- Add a `.env` file to the directory root
+- `cp config/.env.example /.env`
+- Update `/.env` with variables provided by existing dev.
+- Install modules
+
+  ```bash
+  npm install
+  ```
+
+- Start the bot
+
+  ```bash
+  npm run start:dev
+  ```
 
 ## Accounts
 
