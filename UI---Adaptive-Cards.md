@@ -1,4 +1,4 @@
-## Things to note
+## Notes
 * You can’t host an image in the bot framework, it needs to be served through your theme
 * The theme needs to have each card programmed to WCAG 2.1 AA specifications
 
