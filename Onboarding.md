@@ -12,13 +12,26 @@ Onboarding resources:
 
 ## Tools
 
-- VS Code
-- MS Bot Emulator
-- Git
-- Typescript
-- Mocha
+- [restify](http://restify.com/) - Backend framework
+- [TypeScript](https://www.typescriptlang.org/) - Backend programming language
+- [Azure Cloud](https://www.azure.com) - Cloud provider
+- [Data storage](TBD) - TBD
 
 ## Development Machine Setup
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org) version 15.0 or higher
+
+  ```bash
+  # determine node version
+  node --version
+  ```
+
+- [npm](https://www.npmjs.com/)
+- [docker](https://docs.docker.com/get-docker/)
+- [docker-compose](https://docs.docker.com/compose/install/)
+- [bot-framework](https://dev.botframework.com/)
 
 ### Configuring an IDE
 
