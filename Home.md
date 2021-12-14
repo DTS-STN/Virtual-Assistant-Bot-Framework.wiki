@@ -23,4 +23,11 @@ If you would like to learn more about the project, please visit the [project des
 | Repository Name | Repository Link 🔗                        | Repository Description        |
 | --------------- | ----------------------------------------- | ----------------------------- |
 | Alpha-Site      | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application that links to Virtual Assistant |
+| ei-callback-bot  | https://github.com/DTS-STN/ei-callback-bot | Bot service for EI Callback use case |
+| OAS-Callback-Web-App  | https://github.com/DTS-STN/Oas-Callback-Web-App | Front-end for ei-callback-bot, uses Virtual-Assitant-Web-Page. The repo was named before the use case changed.  |
+| oas-unblock-bot  | https://github.com/DTS-STN/oas-unblock-bot | Bot service for OAS Unblock use case |
+| OAS-Unblock-Web-App  | https://github.com/DTS-STN/oas-unblock-web-app | Front-end for oas-unblock-bot, uses Virtual-Assitant-Web-Page |
 | Virtual-Assistant-Web-App  | https://github.com/DTS-STN/Virtual-Assistant-Web-App | VueJS front end application that communicates with the Microsoft Bot Framework code |
+
+
+
