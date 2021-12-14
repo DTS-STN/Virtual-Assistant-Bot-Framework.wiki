@@ -12,17 +12,20 @@ Onboarding resources:
 
 ## Tools
 
+- VS Code
+- MS Bot Emulator
+- Git
+- Typescript
+- Mocha
+
 ## Development Machine Setup
 
 ### Configuring an IDE
-
-In this example, VSCode is used.  VSCode is strongly recommended, but any modern IDE will also work.
 
 * Install VSCode from the following [page](https://code.visualstudio.com/) and follow the onscreen prompts
 * Open VSCode, and install the following packages:
   * gotemplate-syntax
   * Prettier Code formatter
-
 
 ### Install npm
 
