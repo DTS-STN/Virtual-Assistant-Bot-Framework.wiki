@@ -56,11 +56,11 @@ Onboarding resources:
 * The .env file contains ms azure keys required for setting up the chatbot
 * The .env file will be provided to you separately by another dev, it is required to run the bot framework locally
 
-## Installation
+## Installation - Bot
 
 Follow these steps to get started.
 
-- Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/DTS-STN/oas-unblock-bot
