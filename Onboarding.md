@@ -40,12 +40,7 @@ Onboarding resources:
   * gotemplate-syntax
   * Prettier Code formatter
 
-### Sync with Github
-
-* To begin, ensure Git is installed on your machine.  See [here](https://github.com/git-guides/install-git) for an installation guide.
-* Ensure your github account has access to the [repository](https://github.com/DTS-STN).  If you don't have access, reach out to your manager to have your access configured.
-* Open a new terminal within VSCode, navigate to a folder you want the repo to be placed in (using cd / mkdir) and run the command `git clone https://github.com/DTS-STN/ei-callback-bot`
-
+## Getting Started with Bot Building
 ### Clone the Bot repository
 
 ```bash
@@ -102,6 +97,12 @@ Workspaces:
   ```bash
   npm run start:dev
   ```
+
+### Sync with Github
+
+* To begin, ensure Git is installed on your machine.  See [here](https://github.com/git-guides/install-git) for an installation guide.
+* Ensure your github account has access to the [repository](https://github.com/DTS-STN).  If you don't have access, reach out to your manager to have your access configured.
+* Open a new terminal within VSCode, navigate to a folder you want the repo to be placed in (using cd / mkdir) and run the command `git clone https://github.com/DTS-STN/ei-callback-bot`
 
 ## Accounts
 
