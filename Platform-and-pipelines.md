@@ -1,17 +1,37 @@
+# Tools
 
-# Azure Bot Services
+| Tool | Description |
+| --- | --- |
 
-## Development Environments
 
-- Ensure access to Azure via SSO
-- Ensure access to `virtual-assistant-dev` group (can be provided by any Admin)
+## Azure
 
-### Resource groups
+### Development
 
-The intention for all VA Bot developers is to be included in the `virtual-assistant-dev`
-[Virtual Assistant Dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group.
+#### Azure Resource Management (ARM)
 
-### Language Understanding
+Access to Azure is provisioned by your Government of Canada email using ActiveDirectory SSO
+
+All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group.
+
+Resources can only be created by Admins. The process to request a new resource is the following:
+
+- Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
+- Include resource request (eg: database, bot service, etc) and specific details if known
+- Tag Admin and link to the JIRA ticket in virtualassitant-developers Slack channel
+
+
+#### Azure Bot service
+
+*Note: Please allow 30 minutes for changes to bot settings to be reflected in all regions.*
+
+The Azure Bot resource is an update from the Web App Bot/Bot Channels Registration which makes it easier for developers to get started using the Bot Framework Composer bot development tool. Instead of creating resources such as a web app during bot creation, resources are created using Bot Framework Composer which offers more flexibility in what resources are deployed. Composer provides a visual design canvas that makes bot development easier.
+
+##### Direct Line
+
+##### Test Bot on Dev
+
+#### Language Understanding (LUIS)
 
 Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. Users with access to the subscription should have access to the LUIS language tools. LUIS can be trained to handle differently named intents.
 
@@ -22,23 +42,11 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
-### Azure Bot service
-
-*Note: Please allow 30 minutes for changes to bot settings to be reflected in all regions.*
-
-The Azure Bot resource is an update from the Web App Bot/Bot Channels Registration which makes it easier for developers to get started using the Bot Framework Composer bot development tool. Instead of creating resources such as a web app during bot creation, resources are created using Bot Framework Composer which offers more flexibility in what resources are deployed. Composer provides a visual design canvas that makes bot development easier.
-
-#### Direct Line
-
-#### Test Bot on Dev
-
-### Key vault
+#### Key vault
 
 [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
-## Azure-cli
-
-Azure Resource Management (ARM)
+### Azure-cli
 
 The following is a consolidated list of the commands that fit the current Azure CLI design:
 `az {command group} {?sub-command-group} {operation} {parameters}`
@@ -55,7 +63,7 @@ The following is a consolidated list of the commands that fit the current Azure 
 
 - It can take several minutes for keys to be synced after a component is created.  Try refreshing a few times.
 
-# TeamCity
+## TeamCity
 
 We deploy our bots to the K8S cluster, and we use TeamCity to build and deploy to team city. The platform team will be needed to 
 
