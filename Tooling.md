@@ -6,7 +6,6 @@
 | Helm | Helm is the configuration file for building bots to the Azure K8S cluster. |
 | TeamCity | Is a pipeline testing and build tool enabled by platform team, used in both Bot fron-end and back-end application builds.   |
 
-
 ## Azure
 
 ### Ownership
