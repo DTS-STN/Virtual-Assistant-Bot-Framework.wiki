@@ -1,4 +1,6 @@
-# Pipeline Tools
+# Publishing Pipeline 
+
+## Tools
 
 | Tool | Description |
 | --- | --- |
@@ -25,11 +27,11 @@
 
 ---
 
-### Dev enviroments
+### Dev environments
 
 #### Resource Groups
 
-Access to Azure is provisioned by your Government of Canada email using ActiveDirectory SSO
+Access to Azure is provisioned by your Government of Canada email using Active Directory SSO
 
 All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group. This is provision by Azure Resource Management (ARM).
 
@@ -37,9 +39,9 @@ All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/
 
 Resources can only be created by Admins. The process to request a new resource is the following:
 
-1. Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
+1. Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admin (Les or Bing)
 2. Include resource request (eg: database, bot service, etc) and specific details if known
-3. Tag Admin and link to the JIRA ticket in virtualassitant-developers Slack channel
+3. Tag Admin and link to the JIRA ticket in Slack channel virtualassitant-developers
 
 #### Azure Bot service
 
@@ -55,7 +57,7 @@ The Azure Bot resource is an update from the Web App Bot/Bot Channels Registrati
 
 #### Language Understanding (LUIS)
 
-Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. Users with access to the subscription should have access to the LUIS language tools. LUIS can be trained to handle differently named intents.
+Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. 
 
 - Create options: `Authoring`
 - Subscription: `EsDBDMDEDCSub`
@@ -64,8 +66,13 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
-To find the API keys:
+##### API keys
 
+API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
+) manager:
+bdm-dev-virtual-assistant-luis-endpoint-url
+bdm-dev-virtual-assistant-luis-endpoint-access-key-1
+bdm-dev-virtual-assistant-luis-endpoint-access-key-2
 
 
 #### Key vault
