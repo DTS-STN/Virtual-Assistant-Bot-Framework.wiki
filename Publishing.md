@@ -70,9 +70,11 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 
 API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
 ) manager:
-bdm-dev-virtual-assistant-luis-endpoint-url
-bdm-dev-virtual-assistant-luis-endpoint-access-key-1
-bdm-dev-virtual-assistant-luis-endpoint-access-key-2
+
+- bdm-dev-virtual-assistant-luis-endpoint-url
+- bdm-dev-virtual-assistant-luis-endpoint-access-key-1
+- bdm-dev-virtual-assistant-luis-endpoint-access-key-2
+- bdm-dev-virtual-assistant-luis-app-id
 
 
 #### Key vault
