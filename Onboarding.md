@@ -104,6 +104,8 @@ Workspaces:
 * Ensure your github account has access to the [repository](https://github.com/DTS-STN).  If you don't have access, reach out to your manager to have your access configured.
 * Open a new terminal within VSCode, navigate to a folder you want the repo to be placed in (using cd / mkdir) and run the command `git clone https://github.com/DTS-STN/ei-callback-bot`
 
+### Deploy to Azure
+
 For details on Azure resources, please see [Tooling > Dev environments](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Tooling#dev-enviroments "Wiki article")
 
 ## Accounts
