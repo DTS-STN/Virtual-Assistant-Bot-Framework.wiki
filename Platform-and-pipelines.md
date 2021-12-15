@@ -34,7 +34,6 @@ Access to Azure is provisioned by your Government of Canada email using ActiveDi
 
 All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group. This is provision by Azure Resource Management (ARM).
 
-
 ##### Request new Resource
 
 Resources can only be created by Admins. The process to request a new resource is the following:
@@ -42,8 +41,6 @@ Resources can only be created by Admins. The process to request a new resource i
 1. Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
 2. Include resource request (eg: database, bot service, etc) and specific details if known
 3. Tag Admin and link to the JIRA ticket in virtualassitant-developers Slack channel
-
----
 
 #### Azure Bot service
 
@@ -57,8 +54,6 @@ The Azure Bot resource is an update from the Web App Bot/Bot Channels Registrati
 
 - Please **allow 30 minutes** for changes to bot settings to be reflected in all regions.
 
----
-
 #### Language Understanding (LUIS)
 
 Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. Users with access to the subscription should have access to the LUIS language tools. LUIS can be trained to handle differently named intents.
@@ -70,11 +65,15 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
----
-
 #### Key vault
 
 [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
+
+---
+
+### Production
+
+Not in production yet
 
 ---
 
