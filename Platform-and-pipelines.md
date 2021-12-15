@@ -1,37 +1,60 @@
-# Tools
+# Pipeline Tools
 
 | Tool | Description |
 | --- | --- |
+| Azure | Azure is the cloud-computing service maintained by DTS team. Bot Developers are provisioned resources to use and configure as needed.  |
+| Helm | Helm is the configuration file for building bots to the Azure K8S cluster. |
+| TeamCity | Is a pipeline testing and build tool enabled by platform team, used in both Bot fron-end and back-end application builds.   |
 
+---
 
 ## Azure
 
-### Development
+### Ownership
 
-#### Azure Resource Management (ARM)
+- Azure is the cloud-computing service maintained by DTS team.
+- Bot Developers are provisioned resources to use and configure as needed
+
+#### DTS owners
+
+- Eric Dube
+- Ben Larabie
+
+#### DEDC admins
+
+- Bing Gao
+- Les Lakewood
+
+### Dev enviroments
+
+#### Resource Groups
 
 Access to Azure is provisioned by your Government of Canada email using ActiveDirectory SSO
 
-All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group.
+All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group. This is provision by Azure Resource Management (ARM).
+
+
 
 ##### Request new Resource
 
 Resources can only be created by Admins. The process to request a new resource is the following:
 
-- Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
-- Include resource request (eg: database, bot service, etc) and specific details if known
-- Tag Admin and link to the JIRA ticket in virtualassitant-developers Slack channel
-
+1. Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
+2. Include resource request (eg: database, bot service, etc) and specific details if known
+3. Tag Admin and link to the JIRA ticket in virtualassitant-developers Slack channel
 
 #### Azure Bot service
 
-*Note: Please allow 30 minutes for changes to bot settings to be reflected in all regions.*
-
-The Azure Bot resource is an update from the Web App Bot/Bot Channels Registration which makes it easier for developers to get started using the Bot Framework Composer bot development tool. Instead of creating resources such as a web app during bot creation, resources are created using Bot Framework Composer which offers more flexibility in what resources are deployed. Composer provides a visual design canvas that makes bot development easier.
+The Azure Bot resource is an update from the Web App Bot/Bot Channels Registration which makes it easier for developers to get started using the Bot Framework Composer bot development tool. Instead of creating resources such as a web app during bot creation, resources are created using Bot Framework Composer which offers more flexibility in what resources are deployed. 
 
 ##### Direct Line
 
 ##### Test Bot on Dev
+
+##### Trouble-shooting
+
+- Please **allow 30 minutes** for changes to bot settings to be reflected in all regions.
+
 
 #### Language Understanding (LUIS)
 
@@ -48,6 +71,8 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 
 [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
+---
+
 ### Azure-cli
 
 The following is a consolidated list of the commands that fit the current Azure CLI design:
@@ -60,10 +85,6 @@ The following is a consolidated list of the commands that fit the current Azure 
 `az group deployment create`: Add parameter --aux-tenants to support cross tenants.
 
 ---
-
-## Trouble-shooting
-
-- It can take several minutes for keys to be synced after a component is created.  Try refreshing a few times.
 
 ## TeamCity
 
