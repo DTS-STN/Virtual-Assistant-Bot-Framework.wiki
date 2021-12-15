@@ -64,7 +64,13 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
+To find the API keys:
+
+
+
 #### Key vault
+
+
 
 [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
