@@ -76,6 +76,13 @@ API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applic
 - bdm-dev-virtual-assistant-luis-endpoint-access-key-2
 - bdm-dev-virtual-assistant-luis-app-id
 
+- bdm-dev-virtual-assistant-fr-luis-endpoint-url
+- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-1
+- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-2
+- bdm-dev-virtual-assistant-fr-luis-app-id
+
+
+
 
 #### Key vault
 
