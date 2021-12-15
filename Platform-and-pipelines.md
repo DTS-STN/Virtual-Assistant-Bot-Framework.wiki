@@ -14,6 +14,8 @@ Access to Azure is provisioned by your Government of Canada email using ActiveDi
 
 All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group.
 
+##### Request new Resource
+
 Resources can only be created by Admins. The process to request a new resource is the following:
 
 - Submit JIRA ticket as a dependency for your deployments assigned to PO (Farwa), tag an Admiin (Les or Bing)
