@@ -1,4 +1,4 @@
-# [ Title of Design Doc ]
+# Bot Framework with Azure Bot Services
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
