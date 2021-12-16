@@ -11,7 +11,7 @@ Define a set of intents that corresponds to actions users want to take in your a
 
 For example, a travel app defines several intents:
 
-| Travel app intents | Example utterances |
+| App intents | Example utterances |
 | --- | --- |
 | promptConfirmYes | "Yes" |
 | | "Yes, thank you" |
@@ -37,14 +37,18 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Region: `West US`
 - Authoring Tier: `Free`
 
-### Languages:
+### l118
  
 English: [virtual-assistant-bot-en](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/build/intents)
 French: [virtual-assistant-bot-fr](https://www.luis.ai/applications/a0376c5c-6a0c-41ec-9b1a-6e79592fddf1/versions/0.1/build/intents)
 
 ### Naming conventions
 
-
+| Intents | Used by |
+| --- | --- |
+| promptConfirmNo | All bots |
+| promptConfirmYes | All bots |
+| None | All bots |
 
 ### Keys
 
