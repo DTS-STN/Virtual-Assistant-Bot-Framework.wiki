@@ -106,7 +106,7 @@ Workspaces:
 
 ### Deploy to Azure
 
-For details on Azure resources, please see [Tooling > Dev environments](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Tooling#dev-enviroments "Wiki article")
+For details on deploying to Azure resources, please see [Tooling > Dev environments](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Publishing "Wiki article")
 
 ## Accounts
 
