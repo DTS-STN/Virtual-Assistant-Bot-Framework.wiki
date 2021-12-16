@@ -12,6 +12,7 @@ Define a set of intents that corresponds to actions users want to take in your a
 For example, a travel app defines several intents:
 
 | Travel app intents | Example utterances |
+| --- | --- |
 | promptConfirmYes | "Yes" |
 | | "Yes, thank you" |
 | | "Yep" |
