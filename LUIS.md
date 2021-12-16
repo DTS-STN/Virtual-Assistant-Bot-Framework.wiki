@@ -54,6 +54,8 @@ French: [virtual-assistant-bot-fr](https://www.luis.ai/applications/a0376c5c-6a0
 
 Keys are stored in the Azure key vault: [bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
+Update these keys in your `.env` file, and in .kt 
+
 Find the keys under bdmDevDPSKeyVault > Secrets:
 
 - bdm-dev-virtual-assistant-luis-endpoint-url
