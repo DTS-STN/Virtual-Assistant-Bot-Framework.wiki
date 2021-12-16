@@ -23,7 +23,7 @@ If you would like to learn more about the project, please visit the [project des
 | Repository Name | Repository Link 🔗                        | Repository Description        |
 | --------------- | ----------------------------------------- | ----------------------------- |
 | Alpha-Site      | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application that links to Virtual Assistant |
-| always-on-bot |  | https://github.com/DTS-STN/always-on-bot | Bot service for Always-on Bot use case  |
+| always-on-bot | https://github.com/DTS-STN/always-on-bot | Bot service for Always-on Bot use case  |
 | ei-callback-bot  | https://github.com/DTS-STN/ei-callback-bot | Bot service for EI Callback use case |
 | OAS-Callback-Web-App  | https://github.com/DTS-STN/Oas-Callback-Web-App | Front-end for ei-callback-bot, uses Virtual-Assitant-Web-Page. The repo was named before the use case changed.  |
 | oas-unblock-bot  | https://github.com/DTS-STN/oas-unblock-bot | Bot service for OAS Unblock use case |
