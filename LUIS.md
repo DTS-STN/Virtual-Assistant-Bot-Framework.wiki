@@ -26,7 +26,10 @@ French: [virtual-assistant-bot-fr](https://www.luis.ai/applications/a0376c5c-6a0
 API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
 ) manager.
 
-They are also found in our Vault:
+They are also found in our Azure key vault:
+[bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
+
+Find the keys under bdmDevDPSKeyVault - Secrets
 
 - bdm-dev-virtual-assistant-luis-endpoint-url
 - bdm-dev-virtual-assistant-luis-endpoint-access-key-1
