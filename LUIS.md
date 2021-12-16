@@ -1,1 +1,43 @@
-sd
+Language Understanding (LUIS)
+
+## How to use
+
+### Development
+
+Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. 
+
+- Create options: `Authoring`
+- Subscription: `EsDBDMDEDCSub`
+- Resource Group: `virtual-assitant-dev`
+- Name: `DEDC-bot-framework-prototypes`
+- Region: `West US`
+- Authoring Tier: `Free`
+
+English: 
+French: 
+
+### Naming conventions
+
+
+
+
+## Credentials
+
+API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
+) manager:
+
+- bdm-dev-virtual-assistant-luis-endpoint-url
+- bdm-dev-virtual-assistant-luis-endpoint-access-key-1
+- bdm-dev-virtual-assistant-luis-endpoint-access-key-2
+- bdm-dev-virtual-assistant-luis-app-id
+- bdm-dev-virtual-assistant-luis-hostname
+
+- bdm-dev-virtual-assistant-fr-luis-endpoint-url
+- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-1
+- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-2
+- bdm-dev-virtual-assistant-fr-luis-app-id
+- bdm-dev-virtual-assistant-fr-luis-hostname
+
+## Trouble-shooting
+
+- Please **allow 30 minutes** for changes to bot settings to be reflected in all regions.
