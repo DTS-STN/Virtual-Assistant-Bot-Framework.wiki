@@ -1,8 +1,9 @@
 # New Developer Onboarding
 
-Welcome to [Project]! We're excited to have you and hope you'll find these resources helpful.
+Welcome to Virtual Assistant Bot Framework project! 
+We're excited to have you and hope you'll find these resources helpful.
 
-Onboarding resources:
+## On-boarding resources:
 
 | Section | Overview |
 |--|--|
