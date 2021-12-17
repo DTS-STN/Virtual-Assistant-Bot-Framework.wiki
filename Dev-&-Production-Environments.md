@@ -1,7 +1,5 @@
 # Tools
 
-## Context
-
 DECD use of MS Bot Framework deepnds on the SRE team support of Azure and a handful of orchestration tools. DEDC team members have partial management access, but require SRE for certain resource creation alongside Teamcity admin.
 
 | Tool | Description |
@@ -13,16 +11,16 @@ DECD use of MS Bot Framework deepnds on the SRE team support of Azure and a hand
 | Terraform | Interfaces between TeamCity and ARM (Azure Resource Manager). |
 | Traefik | DNS manager for custom app domains |
 
-### Azure
+## Azure
 
 Access to Azure is provisioned by your Government of Canada email using Active Directory SSO
 
-#### Resource Group
+### Resource Group
 
-##### Development
+#### Development
 During development bot share the common [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) resource group. 
 
-##### Request new Resource
+#### Request new Resource
 
 Resources can only be created by Admins. The process to request a new resource is the following:
 
