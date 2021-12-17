@@ -5,7 +5,7 @@ Please specify following team details:
 **Total Team Size**: [X]
 
 | Role               | Name   | Email   | SME |
-| ------------------ | ------ | ------- | |
+| ------------------ | ------ | ------- | --- |
 | Delivery Manager   | [Name] | [Email] | |
 | Software Architect | [Name] | [Email] | |
 | Product Owner      | Farshori, Farwa | farwa.farshori@hrsdc-rhdcc.gc.ca | |
