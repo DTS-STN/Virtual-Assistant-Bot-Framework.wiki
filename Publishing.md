@@ -25,51 +25,26 @@ Resources can only be created by Admins. The process to request a new resource i
 2. Include resource request (eg: database, bot service, etc) and specific details if known
 3. Tag Admin and link to the JIRA ticket in Slack channel virtualassitant-developers
 
-#### Azure Bot service
+#### Azure Bots
 
-The Azure Bot resource is an update from the Web App Bot/Bot Channels Registration which makes it easier for developers to get started using the Bot Framework Composer bot development tool. Instead of creating resources such as a web app during bot creation, resources are created using Bot Framework Composer which offers more flexibility in what resources are deployed. 
+Azure Bots are the published back-end of a bot application.
+
+##### Create an Azure Bot
+
+In Azure Resource Group virtual-assistant-dev, complete the following steps:
+- Create a resource
+- Filter by Azure Bot
+- Select Create Azure Bot
+- Bot Handle name convention: your-bot-name-bdm-dev
+- Subscription: EsDBDMDECDSub
+- Resource Group: virtual-assistant-dev
+- Type of App: Multi-tenant
+- Create New Microsoft App ID: yes
+- Click blue Create button
 
 ##### Direct Line
 
 ##### Test Bot on Dev
-
-##### Trouble-shooting
-
-- Please **allow 30 minutes** for changes to bot settings to be reflected in all regions.
-
-#### Language Understanding (LUIS)
-
-Each Bot uses the same Language Understanding resource which in Development, which is synced to [LUIS](https://www.luis.ai/applications "Go to LUIS.ai") using the EsDBDEDCSub Azure subscription. 
-
-- Create options: `Authoring`
-- Subscription: `EsDBDMDEDCSub`
-- Resource Group: `virtual-assitant-dev`
-- Name: `DEDC-bot-framework-prototypes`
-- Region: `West US`
-- Authoring Tier: `Free`
-
-##### API keys
-
-API and App ID keys are found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
-) manager:
-
-- bdm-dev-virtual-assistant-luis-endpoint-url
-- bdm-dev-virtual-assistant-luis-endpoint-access-key-1
-- bdm-dev-virtual-assistant-luis-endpoint-access-key-2
-- bdm-dev-virtual-assistant-luis-app-id
-- bdm-dev-virtual-assistant-luis-hostname
-
-- bdm-dev-virtual-assistant-fr-luis-endpoint-url
-- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-1
-- bdm-dev-virtual-assistant-fr-luis-endpoint-access-key-2
-- bdm-dev-virtual-assistant-fr-luis-app-id
-- bdm-dev-virtual-assistant-fr-luis-hostname
-
-#### Key vault
-
-
-
-[bdmDevDPSKeyVault](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/ESdCDPSBDMDepot/providers/Microsoft.KeyVault/vaults/bdmDevDPSKeyVault/overview)
 
 ---
 
