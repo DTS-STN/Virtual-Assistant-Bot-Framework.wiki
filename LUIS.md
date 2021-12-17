@@ -56,19 +56,19 @@ Keys are stored in the Azure key vault: [bot-secrets-ccfyp2](https://portal.azur
 
 Update these keys in your `.env` file, and in .kt 
 
-Find the keys under bdmDevDPSKeyVault > Secrets:
+Find the keys under bot-secrets-ccfyp2 > Secrets:
 
-- bdm-dev-virtual-assistant-luis-endpoint-url-en
 - bdm-dev-virtual-assistant-luis-endpoint-access-key-1-en
-- bdm-dev-virtual-assistant-luis-endpoint-access-key-2-en
-- bdm-dev-virtual-assistant-luis-app-id-en
-- bdm-dev-virtual-assistant-luis-hostname-en
-
-- bdm-dev-virtual-assistant-luis-endpoint-url-fr
 - bdm-dev-virtual-assistant-luis-endpoint-access-key-1-fr
+- bdm-dev-virtual-assistant-luis-endpoint-access-key-2-en
 - bdm-dev-virtual-assistant-luis-endpoint-access-key-2-fr
-- bdm-dev-virtual-assistant-luis-app-id-fr
+- bdm-dev-virtual-assistant-luis-endpoint-app-id-en
+- bdm-dev-virtual-assistant-luis-endpoint-app-id-fr
+- bdm-dev-virtual-assistant-luis-endpoint-url-en
+- bdm-dev-virtual-assistant-luis-endpoint-url-fr
+- bdm-dev-virtual-assistant-luis-hostname-en
 - bdm-dev-virtual-assistant-luis-hostname-fr
+
 
 API and App ID keys are also found in the [LUIS resources](https://www.luis.ai/applications/2c2e1d3a-bbc2-4e3a-bee8-8c9ad54ecaaa/versions/0.1/manage/resources
 ) manager.
