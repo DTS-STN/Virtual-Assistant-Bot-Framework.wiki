@@ -13,19 +13,14 @@ DECD use of MS Bot Framework deepnds on the SRE team support of Azure and a hand
 | Terraform | Interfaces between TeamCity and ARM (Azure Resource Manager). |
 | Traefik | DNS manager for custom app domains |
 
-## Azure
-
-### Dev environments
-
-#### Resource Groups
+### Azure
 
 Access to Azure is provisioned by your Government of Canada email using Active Directory SSO
 
-All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group. This is provision by Azure Resource Management (ARM).
+#### Resource Group
 
-##### Keyvault
-
-Keys are stored in the Azure key vault: [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2)
+##### Development
+During development bot share the common [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) resource group. 
 
 ##### Request new Resource
 
@@ -35,11 +30,14 @@ Resources can only be created by Admins. The process to request a new resource i
 2. Include resource request (eg: database, bot service, etc) and specific details if known
 3. Tag Admin and link to the JIRA ticket in Slack channel virtualassitant-developers
 
-#### Azure Bots
+#### Key vault
 
-Azure Bots are the published back-end of a bot application.
+##### Development
+Development keys are stored the Azure key vault [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2) within the 
 
-##### Create an Azure Bot
+### Azure Bots
+
+#### Create an Azure Bot
 
 In Azure Resource Group virtual-assistant-dev, complete the following steps:
 - Create a resource
@@ -52,15 +50,9 @@ In Azure Resource Group virtual-assistant-dev, complete the following steps:
 - Create New Microsoft App ID: yes
 - Click blue Create button
 
-##### Direct Line
+#### Direct Line
 
-##### Test Bot on Dev
-
----
-
-### Production
-
-Not in production yet
+#### Test Bot on Dev
 
 ---
 
