@@ -61,13 +61,12 @@ In Azure Resource Group virtual-assistant-dev, complete the following steps:
 
 The following is a consolidated list of the commands that fit the current Azure CLI design:
 
-`az {command group} {?sub-command-group} {operation} {parameters}`
-
-`az resource`: Improve the examples of the resource module
-`az policy assignment list`: Support listing policy assignments at Management Group scope
-`az deployment group`: Get info about deployment groups
-`az policy assignment create`: Add a description to the --location parameter
-`az group deployment create`: Add parameter --aux-tenants to support cross tenants.
+- `az {command group} {?sub-command-group} {operation} {parameters}`
+- `az resource`: Improve the examples of the resource module
+- `az policy assignment list`: Support listing policy assignments at Management Group scope
+- `az deployment group`: Get info about deployment groups
+- `az policy assignment create`: Add a description to the --location parameter
+- `az group deployment create`: Add parameter --aux-tenants to support cross tenants.
 
 ## Github
 
@@ -106,13 +105,14 @@ version: 0.0.1
 
 The main heml orchestraion file contains the following details where
 
+- [ ] TODO: name - where does this come from?
 - chart, comes from /helm (see above)
 - namespace is your kubernetes namespace (see below)
 - values come from your overrides go template (see below)
 - app label matches your Azure Bot in `virtual-assistant-dev`
 
 ```yaml
-- name: oasubapi-{{ requiredEnv "BRANCH" }}
+- name: nameofbotapi-{{ requiredEnv "BRANCH" }}
   chart: ../helm/charts/name-of-bot-bdm-dev
   namespace: name-of-bot-backend-{{ requiredEnv "BRANCH" }}
   values:
@@ -144,7 +144,17 @@ Example:
 
 ## Kubernetes
 
-### namespace
+Kubernetes (k8s) is our orchestration tool maintained by the SRE team. Helm is...
+
+- [ ] What's it do?
+- [ ] Admins?
+- [ ] Provisioning?
+- [ ] Namespace?
+
+### Namespace
+
+#### Naming coventions
+
 
 ### kubectl
 
