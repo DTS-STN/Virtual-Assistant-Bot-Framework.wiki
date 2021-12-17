@@ -6,7 +6,7 @@ Please specify following team details:
 
 | Role               | Name   | Email   | SME |
 | ------------------ | ------ | ------- | |
-| Delivery Manager   | [Name] | [Email] | 
+| Delivery Manager   | [Name] | [Email] | |
 | Software Architect | [Name] | [Email] | |
 | Product Owner      | Farshori, Farwa | farwa.farshori@hrsdc-rhdcc.gc.ca | |
 | Scrum Master       | Muhammad, Arfan | arfan.muhammad@hrsdc-rhdcc.gc.ca | |
