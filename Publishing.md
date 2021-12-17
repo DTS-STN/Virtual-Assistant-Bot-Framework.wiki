@@ -17,6 +17,10 @@ Access to Azure is provisioned by your Government of Canada email using Active D
 
 All VA Bot developers will use [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) Resource Group. This is provision by Azure Resource Management (ARM).
 
+##### Keyvault
+
+Keys are stored in the Azure key vault: [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2)
+
 ##### Request new Resource
 
 Resources can only be created by Admins. The process to request a new resource is the following:
