@@ -12,8 +12,8 @@ Please specify following team details:
 | Scrum Master       | Muhammad, Arfan | arfan.muhammad@hrsdc-rhdcc.gc.ca | |
 | SRE Lead           | Dube, Eric | eric.dube@hrsdc-rhdcc.gc.ca | Azure and Teamcity |
 | SRE Support        | Larabie, Ben | benjamin.larabie@hrsdc-rhdcc.gc.ca | Azure and Teamcity |
-| Developer          | Gao, Bing | bing.gao@hrsdc-rhdcc.gc.ca, bing@freshworks.io | oas-callback, Azure admin |
-| Developer          | Lakewood, Les | les.lakewood@hrsdc-rhdcc.gc.ca, les.lakewood@ca.ey.com | |
+| Developer          | Gao, Bing | bing.gao@hrsdc-rhdcc.gc.ca, bing@freshworks.io | ei-callback-bot, Azure admin |
+| Developer          | Lakewood, Les | les.lakewood@hrsdc-rhdcc.gc.ca, les.lakewood@ca.ey.com | oas-unblock-bot, Azure admin |
 | Developer          | Buddepu, Gurunadham | gurunadham.buddepu@hrsdc-rhdcc.gc.ca | always-on-bot |
 | Developer          | Chetlapalli, Raju | raju.chetlapalli@hrsdc-rhdcc.gc.ca | always-on-bot |
 | Developer          | [Name] | [Email] | |
