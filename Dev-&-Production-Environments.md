@@ -15,12 +15,12 @@ DECD use of MS Bot Framework deepnds on the SRE team support of Azure and a hand
 
 Access to Azure is provisioned by your Government of Canada email using Active Directory SSO
 
-### Resource Group
+### Resource Groups
 
 #### Development
 During development bot share the common [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) resource group. 
 
-#### Request new Resource
+### Request new Resource
 
 Resources can only be created by Admins. The process to request a new resource is the following:
 
@@ -28,9 +28,9 @@ Resources can only be created by Admins. The process to request a new resource i
 2. Include resource request (eg: database, bot service, etc) and specific details if known
 3. Tag Admin and link to the JIRA ticket in Slack channel virtualassitant-developers
 
-#### Key vault
+### Key vault
 
-##### Development
+#### Development
 Development keys are stored the Azure key vault [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2) within the 
 
 ### Azure Bots
