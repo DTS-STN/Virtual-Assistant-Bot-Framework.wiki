@@ -1,31 +1,13 @@
-# Publishing Pipeline 
-
-## Tools
+# Tools
 
 | Tool | Description |
 | --- | --- |
 | Azure | Azure is the cloud-computing service maintained by DTS team. Bot Developers are provisioned resources to use and configure as needed.  |
 | Helm | Helm is the configuration file for building bots to the Azure K8S cluster. |
 | TeamCity | Is a pipeline testing and build tool enabled by platform team, used in both Bot fron-end and back-end application builds.   |
+| Terraform| Interfaces between TeamCity and ARM (Azure Resource Manager). |
 
 ## Azure
-
-### Ownership
-
-- Azure is the cloud-computing service maintained by DTS team.
-- Bot Developers are provisioned resources to use and configure as needed
-
-#### DTS owners
-
-- Eric Dube
-- Ben Larabie
-
-#### DEDC admins
-
-- Bing Gao
-- Les Lakewood
-
----
 
 ### Dev environments
 
