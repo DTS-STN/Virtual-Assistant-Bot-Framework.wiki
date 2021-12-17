@@ -33,7 +33,7 @@ Each Bot uses the same Language Understanding resource which in Development, whi
 - Create options: `Authoring`
 - Subscription: `EsDBDMDEDCSub`
 - Resource Group: `virtual-assitant-dev`
-- Name: `DEDC-bot-framework-prototypes`
+- Name: `virtualassistantluisbdmdev-Authoring`
 - Region: `West US`
 - Authoring Tier: `Free`
 
