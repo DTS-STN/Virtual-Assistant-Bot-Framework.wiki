@@ -4,36 +4,20 @@ Please specify following team details:
 
 **Total Team Size**: [X]
 
-| Role               | Name   | Email   |
-| ------------------ | ------ | ------- |
-| Delivery Manager   | [Name] | [Email] |
-| Software Architect | [Name] | [Email] |
-| Product Owner      | Farshori, Farwa | farwa.farshori@hrsdc-rhdcc.gc.ca |
-| Scrum Master       | Muhammad, Arfan | arfan.muhammad@hrsdc-rhdcc.gc.ca |
-| SRE Lead           | Dube, Eric | eric.dube@hrsdc-rhdcc.gc.ca |
-| SRE Support        | Larabie, Ben | benjamin.larabie@hrsdc-rhdcc.gc.ca |
-| Developer          | Gao, Bing | bing.gao@hrsdc-rhdcc.gc.ca, bing@freshworks.io |
-| Developer          | Lakewood, Les | les.lakewood@hrsdc-rhdcc.gc.ca, les.lakewood@ca.ey.com |
-| Developer          | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Developer          | [Name] | [Email] |
-| Tester             | [Name] | [Email] |
-
-### Ownership
-
-- Azure is the cloud-computing service maintained by SRE team.
-- Bot Developers are provisioned resources to use and configure as needed
-
-#### DTS owners
-
-- Eric Dube
-- Ben Larabie
-
-#### DECD admins
-
-- Bing Gao
-- Les Lakewood
-
+| Role               | Name   | Email   | SME |
+| ------------------ | ------ | ------- | |
+| Delivery Manager   | [Name] | [Email] | 
+| Software Architect | [Name] | [Email] | |
+| Product Owner      | Farshori, Farwa | farwa.farshori@hrsdc-rhdcc.gc.ca | |
+| Scrum Master       | Muhammad, Arfan | arfan.muhammad@hrsdc-rhdcc.gc.ca | |
+| SRE Lead           | Dube, Eric | eric.dube@hrsdc-rhdcc.gc.ca | Azure and Teamcity |
+| SRE Support        | Larabie, Ben | benjamin.larabie@hrsdc-rhdcc.gc.ca | Azure and Teamcity |
+| Developer          | Gao, Bing | bing.gao@hrsdc-rhdcc.gc.ca, bing@freshworks.io | oas-callback, Azure admin |
+| Developer          | Lakewood, Les | les.lakewood@hrsdc-rhdcc.gc.ca, les.lakewood@ca.ey.com | |
+| Developer          | Buddepu, Gurunadham | gurunadham.buddepu@hrsdc-rhdcc.gc.ca | always-on-bot |
+| Developer          | Chetlapalli, Raju | raju.chetlapalli@hrsdc-rhdcc.gc.ca | always-on-bot |
+| Developer          | [Name] | [Email] | |
+| Tester             | [Name] | [Email] | |
 
 ## Responsibilities
 
