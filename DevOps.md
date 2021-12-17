@@ -18,7 +18,8 @@ Access to Azure is provisioned by your Government of Canada email using Active D
 ### Resource Groups
 
 #### Development
-During development bot share the common [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) resource group. 
+
+During development bot share the common [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev) resource group.
 
 ### Request new Resource
 
@@ -31,13 +32,15 @@ Resources can only be created by Admins. The process to request a new resource i
 ### Key vault
 
 #### Development
-Development keys are stored the Azure key vault [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2) within the 
+
+Development keys are stored the Azure key vault [bot-secrets-ccfyp2](https://portal.azure.com/#@014gc.onmicrosoft.com/asset/Microsoft_Azure_KeyVault/KeyVault/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/providers/Microsoft.KeyVault/vaults/bot-secrets-ccfyp2) within the
 
 ### Azure Bots
 
 #### Create an Azure Bot
 
 In Azure Resource Group virtual-assistant-dev, complete the following steps:
+
 - Create a resource
 - Filter by Azure Bot
 - Select Create Azure Bot
@@ -57,6 +60,7 @@ In Azure Resource Group virtual-assistant-dev, complete the following steps:
 ### Azure-cli
 
 The following is a consolidated list of the commands that fit the current Azure CLI design:
+
 `az {command group} {?sub-command-group} {operation} {parameters}`
 
 `az resource`: Improve the examples of the resource module
@@ -65,29 +69,93 @@ The following is a consolidated list of the commands that fit the current Azure 
 `az policy assignment create`: Add a description to the --location parameter
 `az group deployment create`: Add parameter --aux-tenants to support cross tenants.
 
+## Github
 
+On PR (Pull request) creation or update, DevOps Pipelines will run the entire API unit-test collection and integration tests.
+
+The GitHub action runs testing and builds the docker container for bot backend.
 
 ## Helm
 
 [TeamCity](https://teamcity.dts-stn.com/ 'TeamCity Login') uses helm tool to deploy the container image to k8s cluster.
 
-See configurations at:
+### /helm
 
-- `/helm`
-- `/helmfile`
+Each bot needs a directory with the following naming convention:
+`/helm/charts/name-of-bot-bdm-dev` where `name-of-bot-bdm-dev` matches this bot's Azure Bot resource in the `virtual-assistant-dev` resource group.
 
+See [oas-unblock-bot example](https://github.com/DTS-STN/oas-unblock-bot/tree/main/helm/charts/oas-unblock-bot-bdm-dev).
+
+#### Charts
+
+Edit `Charts.yaml` requires the following convention:
+
+```yaml
+apiVersion: v1
+appVersion: "1.0"
+description: Your Bot API
+name: name-of-bot-bdm-dev
+version: 0.0.1
+```
+
+### /helmfile
+
+#### Bash script
+
+#### Yaml config
+
+The main heml orchestraion file contains the following details where
+
+- chart, comes from /helm (see above)
+- namespace is your kubernetes namespace (see below)
+- values come from your overrides go template (see below)
+- app label matches your Azure Bot in `virtual-assistant-dev`
+
+```yaml
+- name: oasubapi-{{ requiredEnv "BRANCH" }}
+  chart: ../helm/charts/name-of-bot-bdm-dev
+  namespace: name-of-bot-backend-{{ requiredEnv "BRANCH" }}
+  values:
+    - overrides/name-of-bot-bdm-dev-api.yaml.gotmpl
+  labels:
+      category: prototype
+      app: name-of-bot-bdm-dev
+      tier: api
+  wait: false
+  installed: true
+  force: false
+```
+
+#### Overrides
+
+The overrides directory contains file is Go template file, which amoung other configurations, has a list of Key Vault names and secrets. These need to contain your [key vault](#key-vaults) SECRET_LIST.
+
+`/helmfile/overrides/name-of-bot-bdm-dev-api.yaml.gotmpl` where `name-of-bot-bdm-dev` matches this bot's Azure Bot resource in the `virtual-assistant-dev` resource group. See [oas-unblock-bot example](https://github.com/DTS-STN/oas-unblock-bot/tree/main/helmfile/overrides).
+
+Example:
+
+```go
+- name: MicrosoftAppId
+  valueFrom:
+    secretKeyRef:
+      name: name-of-bot-api-az-credentials
+      key: bdm-dev-name-of-bot-appid
+```
+
+## Kubernetes
+
+### namespace
+
+### kubectl
+
+`kubectl get pods --namespace oas-ub-main`
+`kubectl get pods --namespace oas-unblock-main`
 
 ## TeamCity
 
 We deploy our bots to the K8S cluster, and we use TeamCity to build and deploy to team city. The platform team will be needed to set up TeamCity projects.
 
 Our Bots leverages GitHub actions and [TeamCity Pipelines](https://teamcity.dts-stn.com/project/DecdBots?mode=builds#all-projects 'TeamCity Login') for performing pre-merge regression testing.
-
-### Github actions
-
-On PR creation or update, the Pipelines will run the entire API test collection, as well as the integration tests. 
-
-The GitHub action will run testing and build docker container for application.
 
 ### Terraform
 
