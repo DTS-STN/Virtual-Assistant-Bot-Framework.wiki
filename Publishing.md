@@ -1,11 +1,17 @@
 # Tools
 
+## Context
+
+DECD use of MS Bot Framework deepnds on the SRE team support of Azure and a handful of orchestration tools. DEDC team members have partial management access, but require SRE for certain resource creation alongside Teamcity admin.
+
 | Tool | Description |
 | --- | --- |
 | Azure | Azure is the cloud-computing service maintained by DTS team. Bot Developers are provisioned resources to use and configure as needed.  |
+| Git | Git actions are used to trigger pipeline events |
 | Helm | Helm is the configuration file for building bots to the Azure K8S cluster. |
 | TeamCity | Is a pipeline testing and build tool enabled by platform team, used in both Bot fron-end and back-end application builds.   |
-| Terraform| Interfaces between TeamCity and ARM (Azure Resource Manager). |
+| Terraform | Interfaces between TeamCity and ARM (Azure Resource Manager). |
+| Traefik | DNS manager for custom app domains |
 
 ## Azure
 
