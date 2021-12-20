@@ -165,7 +165,33 @@ Kubernetes (k8s) is our orchestration tool maintained by the SRE team. Helm is..
 
 We deploy our bots to the K8S cluster, and we use TeamCity to build and deploy to team city. The platform team will be needed to set up TeamCity projects.
 
+### Automated testing
 Our Bots leverages GitHub actions and [TeamCity Pipelines](https://teamcity.dts-stn.com/project/DecdBots?mode=builds#all-projects 'TeamCity Login') for performing pre-merge regression testing.
+
+### Create Bot in TeamCity
+
+1. From [DECD Bots](https://teamcity.dts-stn.com/admin/editProject.html?projectId=DecdBots) Project, select [create subproject](https://teamcity.dts-stn.com/admin/createObjectMenu.html?projectId=DecdBots&showMode=createProjectMenu&autoExpand=&cameFromUrl=%2Fadmin%2FeditProject.html%3FprojectId%3DDecdBots).
+2. Create a link to your DTS-STN bot repo in GitHub by completing the following details:
+  - Parent project: `DECD Bots`
+  - Repository URL: `DTS-STN GitHub bot repo`
+  - Username: 	`GitHub username`
+  - Password / access token: `Your GitHub PAT (personal access token)`
+
+3. Once the connection is `verified`, you will be prompted to enter a name for your build configuration. Please follow the naming convention *Name of Bot BDM Dev*.
+4. Once the new sub-project, build configuration and VCS root "https://github.com/DTS-STN/always-on-bot#refs/heads/main" have been successfully created, select all auto-detected build steps and 'apply'.
+
+Build steps and their settings are detected automatically by scanning VCS repository. 
+You can configure build steps manually if auto-detect did not find relevant build steps. 
+
+| Build Step | Parameters Description |
+| --- | --- |
+| Docker Compose | Start/stop docker-compose from 'docker-compose.yml' |
+| Node.js | Shell script: npm ci |
+| Node.js | Shell script: npm install eslint-teamcity, ./node_modules/.bin/eslint --format ./node_modules/eslint-teamcity/index.js ...
+| Node.js | Shell script: npm run lint |
+| Node.js | Shell script: npm install mocha-teamcity-reporter ..., npm run coverage ... |
+| Node.js | Shell script: npm run test |
+| Command Line | Custom script: ./helmfile/bdmDevContext.sh |
 
 ### Terraform
 
