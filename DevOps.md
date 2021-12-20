@@ -238,4 +238,11 @@ Follow the same steps to create a bot in Teamcity, with the following build step
 - Type: `Linux`
 - Arguments: `--rm -e ARM_CLIENT_ID=%env.ARM_CLIENT_ID% -e ARM_CLIENT_SECRET=%env.ARM_CLIENT_SECRET% -e ARM_SUBSCRIPTION_ID=%env.ARM_SUBSCRIPTION_ID% -e ARM_TENANT_ID=%env.ARM_TENANT_ID%`
 
+| Name | Value |
+| --- | --- | 
+| env.ARM_CLIENT_ID | %vault:dps-bdm-dev/teamcity-terraform-service-principal!/id% |
+| env.ARM_CLIENT_SECRET |  %vault:dps-bdm-dev/teamcity-terraform-service-principal!/pass%  |
+| env.ARM_SUBSCRIPTION_ID | %vault:dps-bdm-dev/azure!/dev-subscription-id% |
+| env.ARM_TENANT_ID | %vault:dts-sre/azure!/tenant-id% |
+
 The configurations are held in `/terraform/azure`.
