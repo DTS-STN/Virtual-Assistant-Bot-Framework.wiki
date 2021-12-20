@@ -223,4 +223,19 @@ az acr login -n MTSContainers
 
 OAS Unblock bot [Terraform is configured here](https://teamcity.dts-stn.com/buildConfiguration/OasUnlockBot_Terraform_TerraformOasUnblockBot?#all-projects 'Unblock Bot Terraform profile').
 
+### Create Bot in Terraform
+
+Follow the same steps to create a bot in Teamcity, with the following build step configuration:
+
+- Runner type: `Command Line`
+- Step name: `Terraform Init`
+- Execute step: 
+- Working directory: `%system.teamcity.build.checkoutDir%`
+- Run: `Custom script`
+- Custom script: `./terraform/azure/apply.sh`
+- Stderr: `warning`
+​- Run step with Docker: `zenika/terraform-azure-cli:release-6.1_terraform-1.0.6_azcli-2.28.1`
+- Type: `Linux`
+- Arguments: `--rm -e ARM_CLIENT_ID=%env.ARM_CLIENT_ID% -e ARM_CLIENT_SECRET=%env.ARM_CLIENT_SECRET% -e ARM_SUBSCRIPTION_ID=%env.ARM_SUBSCRIPTION_ID% -e ARM_TENANT_ID=%env.ARM_TENANT_ID%`
+
 The configurations are held in `/terraform/azure`.
