@@ -176,22 +176,38 @@ Our Bots leverages GitHub actions and [TeamCity Pipelines](https://teamcity.dts-
   - Repository URL: `DTS-STN GitHub bot repo`
   - Username: 	`GitHub username`
   - Password / access token: `Your GitHub PAT (personal access token)`
+3. Once the connection is `verified`, a prompt will ask you to name your build configuration, follow the naming convention *Name of Bot BDM Dev*.
+4. Manually create the following 4 build steps:
 
-3. Once the connection is `verified`, you will be prompted to enter a name for your build configuration. Please follow the naming convention *Name of Bot BDM Dev*.
-4. Once the new sub-project, build configuration and VCS root "https://github.com/DTS-STN/always-on-bot#refs/heads/main" have been successfully created, select all auto-detected build steps and 'apply'.
+1.
+Name: `Build Docker Container`
+Type: `Docker`
+Docker: `build` 
+Dockerfile location: `Dockerfile.dev`
 
-Build steps and their settings are detected automatically by scanning VCS repository. 
-You can configure build steps manually if auto-detect did not find relevant build steps. 
+2.
+Name: `Log In To Azure`
+Type: `Command Line`
+Custom script: 
 
-| Build Step | Parameters Description |
-| --- | --- |
-| Docker Compose | Start/stop docker-compose from 'docker-compose.yml' |
-| Node.js | Shell script: npm ci |
-| Node.js | Shell script: npm install eslint-teamcity, ./node_modules/.bin/eslint --format ./node_modules/eslint-teamcity/index.js ...
-| Node.js | Shell script: npm run lint |
-| Node.js | Shell script: npm install mocha-teamcity-reporter ..., npm run coverage ... |
-| Node.js | Shell script: npm run test |
-| Command Line | Custom script: ./helmfile/bdmDevContext.sh |
+```bash
+az login --service-principal -u %TEAMCITY_USER% -p %TEAMCITY_PASS% --tenant %env.TENANT-ID%
+az account set -s %env.SUBSCRIPTION%
+az acr login -n MTSContainers
+```
+
+3.
+Name: `Push Image to ACR`
+Type: `Docker`
+Docker: `push` 
+Remove image(s) after push: `yes`
+Image name:tag `%env.ACR_DOMAIN%/%env.PROJECT%:%env.DOCKER_TAG%;`
+
+4.
+Name: `Helmfile Deploy`
+Type: `Command Line`
+Custom script: `cd ./helmfile/scripts && ./apply.sh`
+
 
 ### Terraform
 
