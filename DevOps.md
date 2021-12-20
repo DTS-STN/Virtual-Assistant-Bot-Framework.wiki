@@ -217,13 +217,13 @@ az acr login -n MTSContainers
 - Type: `Command Line`
 - Custom script: `cd ./helmfile/scripts && ./apply.sh`
 
-### Terraform
+## Terraform
 
 [Terraform](https://www.terraform.io/intro/index.html 'Terraform intro') is an infrastructure as code (IaC) tool that allows you to build, change, and version infrastructure safely and efficiently.
 
 OAS Unblock bot [Terraform is configured here](https://teamcity.dts-stn.com/buildConfiguration/OasUnlockBot_Terraform_TerraformOasUnblockBot?#all-projects 'Unblock Bot Terraform profile').
 
-#### Create Bot in Terraform
+### Create Bot with Terraform
 
 Follow the same steps to create a bot in Teamcity, with the following build step configuration:
 
