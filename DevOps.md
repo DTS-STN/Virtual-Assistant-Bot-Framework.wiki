@@ -223,7 +223,7 @@ az acr login -n MTSContainers
 
 OAS Unblock bot [Terraform is configured here](https://teamcity.dts-stn.com/buildConfiguration/OasUnlockBot_Terraform_TerraformOasUnblockBot?#all-projects 'Unblock Bot Terraform profile').
 
-### Create Bot in Terraform
+#### Create Bot in Terraform
 
 Follow the same steps to create a bot in Teamcity, with the following build step configuration:
 
