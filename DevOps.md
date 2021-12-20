@@ -170,14 +170,23 @@ Our Bots leverages GitHub actions and [TeamCity Pipelines](https://teamcity.dts-
 
 ### Create Bot in TeamCity
 
-1. From [DECD Bots](https://teamcity.dts-stn.com/admin/editProject.html?projectId=DecdBots) Project, select [create subproject](https://teamcity.dts-stn.com/admin/createObjectMenu.html?projectId=DecdBots&showMode=createProjectMenu&autoExpand=&cameFromUrl=%2Fadmin%2FeditProject.html%3FprojectId%3DDecdBots).
-2. Create a link to your DTS-STN bot repo in GitHub by completing the following details:
+From [DECD Bots](https://teamcity.dts-stn.com/admin/editProject.html?projectId=DecdBots) Project, select [create subproject](https://teamcity.dts-stn.com/admin/createObjectMenu.html?projectId=DecdBots&showMode=createProjectMenu&autoExpand=&cameFromUrl=%2Fadmin%2FeditProject.html%3FprojectId%3DDecdBots).
+
+#### Connecting to repo 
+
+Create a link to your DTS-STN bot repo in GitHub by completing the following details:
   - Parent project: `DECD Bots`
   - Repository URL: `DTS-STN GitHub bot repo`
   - Username: 	`GitHub username`
   - Password / access token: `Your GitHub PAT (personal access token)`
-3. Once the connection is `verified`, a prompt will ask you to name your build configuration, follow the naming convention *Name of Bot BDM Dev*.
-4. Manually create the following 4 build steps:
+
+#### Naming Build Configuration 
+
+Once the connection is `verified`, a prompt will ask you to name your build configuration, follow the naming convention *Name of Bot BDM Dev*.
+
+#### Create Build Configuration 
+
+Manually create the following 4 build steps:
 
 1.
 - Name: `Build Docker Container`
