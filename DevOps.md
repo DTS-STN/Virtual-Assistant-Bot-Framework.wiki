@@ -180,15 +180,15 @@ Our Bots leverages GitHub actions and [TeamCity Pipelines](https://teamcity.dts-
 4. Manually create the following 4 build steps:
 
 1.
-Name: `Build Docker Container`
-Type: `Docker`
-Docker: `build` 
-Dockerfile location: `Dockerfile.dev`
+- Name: `Build Docker Container`
+- Type: `Docker`
+- Docker: `build` 
+- Dockerfile location: `Dockerfile.dev`
 
 2.
-Name: `Log In To Azure`
-Type: `Command Line`
-Custom script: 
+- Name: `Log In To Azure`
+- Type: `Command Line`
+- Custom script: 
 
 ```bash
 az login --service-principal -u %TEAMCITY_USER% -p %TEAMCITY_PASS% --tenant %env.TENANT-ID%
@@ -197,17 +197,16 @@ az acr login -n MTSContainers
 ```
 
 3.
-Name: `Push Image to ACR`
-Type: `Docker`
-Docker: `push` 
-Remove image(s) after push: `yes`
-Image name:tag `%env.ACR_DOMAIN%/%env.PROJECT%:%env.DOCKER_TAG%;`
+- Name: `Push Image to ACR`
+- Type: `Docker`
+- Docker: `push` 
+- Remove image(s) after push: `yes`
+- Image name:tag `%env.ACR_DOMAIN%/%env.PROJECT%:%env.DOCKER_TAG%;`
 
 4.
-Name: `Helmfile Deploy`
-Type: `Command Line`
-Custom script: `cd ./helmfile/scripts && ./apply.sh`
-
+- Name: `Helmfile Deploy`
+- Type: `Command Line`
+- Custom script: `cd ./helmfile/scripts && ./apply.sh`
 
 ### Terraform
 
