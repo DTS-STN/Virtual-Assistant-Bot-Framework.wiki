@@ -2,7 +2,7 @@
 
 ## Welcome
 
-This wiki contains information about the back end of the Virtual Assistant Pilot project.
+This wiki contains information about the Virtual Assistant Bot Pilot project, including front-end and back-end applications.
 
 If you would like to learn more about the project, please visit the [project description](https://alpha.service.canada.ca/projects/virtual-assistant) page on the [Service Canada Labs website](https://alpha.service.canada.ca/).
 
