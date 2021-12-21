@@ -17,7 +17,7 @@ If you would like to learn more about the project, please visit the [project des
 | [Virtual Assistant Web App](./05-virtual-assistant-web-app) | Documents Bot back end integration with front end app.                  |![draft status](https://img.shields.io/badge/Status-Draft-red)
 | [LUIS](./06-luis) | LUIS Language understanding                  | ![draft status](https://img.shields.io/badge/Status-Draft-red)
 | [Adaptive Cards](./07-adaptive-cards) | Documents use of Adaptive Cards UI framework                  | ![draft status](https://img.shields.io/badge/Status-Draft-red) |
-| [DevOps & Publishing](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/08.-DevOps-Publishing) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [DevOps & Publishing](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/08.-DevOps-&-Publishing) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
 
 
 
