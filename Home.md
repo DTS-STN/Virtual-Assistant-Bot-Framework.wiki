@@ -10,9 +10,9 @@ If you would like to learn more about the project, please visit the [project des
 
 | Topic                                                 | Description                                                  | Status         |
 | ----------------------------------------------------- | ------------------------------------------------------------ | ------------   |
-| [Architecture](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Architecture)                     | Documents related to software architecture                   |![draft status](https://img.shields.io/badge/Status-Draft-red)|
-| [Design Document](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Design-Document)                   | Documents related to engineering design                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
-| [Team](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/3.-Team)                                     | Documents related to team structure                          | ![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Architecture](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Architecture)                     | Documents related to software architecture                   |![draft status](https://img.shields.io/badge/Status-Draft-red) |
+| [Design Document](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Design-Document)                   | Documents related to engineering design                  |![draft status](https://img.shields.io/badge/Status-Draft-red) |
+| [Team](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/3.-Team)                                     | Documents related to team structure                          | ![draft status](https://img.shields.io/badge/Status-Draft-red) |
 | [Developer Onboarding](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/4.-Developer-Onboarding)                         | Documents related to new developer onboarding                |![draft status](https://img.shields.io/badge/Status-Draft-red)
 | [Virtual Assistant Web App](./05-virtual-assistant-web-app) | Documents Bot back end integration with front end app.                  |![draft status]
 | [LUIS](./06-luis) | LUIS Language understanding                  |![draft status]
