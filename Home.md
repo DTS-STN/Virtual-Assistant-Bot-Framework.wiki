@@ -15,7 +15,7 @@ If you would like to learn more about the project, please visit the [project des
 | [Team](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/03.-Team)                                     | Documents related to team structure                          | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow) |
 | [Developer Onboarding](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/04.-Developer-Onboarding)                         | Documents related to new developer onboarding                |![draft status](https://img.shields.io/badge/Status-Draft-red)
 | [Virtual Assistant Web App](./05-virtual-assistant-web-app) | Documents Bot back end integration with front end app.                  |![draft status](https://img.shields.io/badge/Status-Draft-red)
-| [LUIS](./06-luis) | LUIS Language understanding                  | ![draft status](https://img.shields.io/badge/Status-Draft-red)
+| [LUIS](./06-luis) | LUIS Language understanding                  | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 | [Adaptive Cards](./07-adaptive-cards) | Documents use of Adaptive Cards UI framework                  | ![draft status](https://img.shields.io/badge/Status-Draft-red) |
 | [DevOps & Publishing](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/08.-DevOps-&-Publishing) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
 
