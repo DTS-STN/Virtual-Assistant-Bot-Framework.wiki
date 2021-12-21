@@ -1,26 +1,11 @@
-# New Developer Onboarding
-
-Welcome to Virtual Assistant Bot Framework project! 
-We're excited to have you and hope you'll find these resources helpful.
-
-## On-boarding resources:
-
-| Section | Overview |
-|--|--|
-| [Tools](#tools) | Tools you will need to install on your machine |
-| [Development Machine Setup](#development-machine-setup) | Development machine setup for this project |
-| [Accounts](#accounts) | Accounts you will need access to |
-
-## Tools
+# Technology Stack
 
 - [restify](http://restify.com/) - Backend framework
 - [TypeScript](https://www.typescriptlang.org/) - Backend programming language
 - [Azure Cloud](https://www.azure.com) - Cloud provider
 - [Data storage](TBD) - TBD
 
-## Development Machine Setup
-
-### Prerequisites
+## Prerequisites
 
 - [Node.js](https://nodejs.org) version 15.0 or higher
 
@@ -30,19 +15,19 @@ We're excited to have you and hope you'll find these resources helpful.
   ```
 
 - [npm](https://www.npmjs.com/)
+- [bot-framework](https://dev.botframework.com/)
+- [bot-framework-emulator](https://github.com/Microsoft/BotFramework-Emulator/releases)
 - [docker](https://docs.docker.com/get-docker/)
 - [docker-compose](https://docs.docker.com/compose/install/)
-- [bot-framework](https://dev.botframework.com/)
+- [Git](https://github.com/git-guides/install-git) 
+- [VSCode](https://code.visualstudio.com/)
+  - Install the following packages:
+    - gotemplate-syntax
+    - Prettier Code formatter
 
-### Configuring an IDE
+## Local development
 
-* Install VSCode from the following [page](https://code.visualstudio.com/) and follow the onscreen prompts
-* Open VSCode, and install the following packages:
-  * gotemplate-syntax
-  * Prettier Code formatter
-
-## Getting Started with Bot Building
-### Clone the Bot repository
+### Clone an existing Virtual Assistant Bot
 
 ```bash
 git clone https://github.com/DTS-STN/oas-unblock-bot
@@ -50,16 +35,20 @@ git clone https://github.com/DTS-STN/oas-unblock-bot
 
 or
 
-```back
+```bash
 git clone git@github.com:DTS-STN/oas-callback-bot.git
 ```
 
-### Running the project with docker
+### Run the project
 
 1. Add a `.env` file to `root`
 
 - `cp .config/.env.example ./.env`
-- Update `.env` with variables provided by existing dev.
+- Update root `.env` with variables provided by existing dev or found in Azure app settings.
+
+#### Docker
+
+##### Start
 
 To run the server
 
@@ -67,56 +56,76 @@ To run the server
 make run-local-development
 ```
 
+##### Stop
+
 To tear down your environment:
 
 ```bash
 make close-local
 ```
 
-Workspaces:
+##### Workspaces
 
-- Server - `make local-server-workspace`
+```bash
+make local-server-workspace`
+```
 
-### .env setup
-* The .env file contains ms azure keys required for setting up the chatbot
-* The .env file will be provided to you separately by another dev, it is required to run the bot framework locally
+#### NPM
 
-- Add a `.env` file to the directory root
-- `cp config/.env.example /.env`
-- Update `/.env` with variables provided by existing dev.
+##### Install packages
 
-### Running the project with npm
+```bash
+npm install && npm install -g ts-node
+```
 
-- Install modules
+##### Start development server
 
-  ```bash
-  npm install && npm install -g ts-node
-  ```
+```bash
+npm run start:dev
+```
 
-- Start the bot
+##### Bot Framework Emulator
 
-  ```bash
-  npm run start:dev
-  ```
+[Bot Framework Emulator](https://github.com/microsoft/botframework-emulator) is a desktop application that allows bot developers to test and debug their bots on localhost or running remotely through a tunnel.
 
-### Sync with Github
+Install the [latest Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator/releases)
 
-* To begin, ensure Git is installed on your machine.  See [here](https://github.com/git-guides/install-git) for an installation guide.
-* Ensure your github account has access to the [repository](https://github.com/DTS-STN).  If you don't have access, reach out to your manager to have your access configured.
-* Open a new terminal within VSCode, navigate to a folder you want the repo to be placed in (using cd / mkdir) and run the command `git clone https://github.com/DTS-STN/ei-callback-bot`
+1. Launch Bot Framework Emulator
+2. File -> Open Bot
+3. Enter a Bot URL of `http://localhost:3978/api/messages`
+4. Enter a Dev Bot URL `https://dts-oas-unblock-bot-dev.bdm-dev.dts-stn.com/api/messages`. If you are using docker container or connect to dev env from your local laptop, please download ngrok and config as below, otherwise skip this step.
+5. Enter MicrosoftAppId and MicrosoftAppPassword from your .env file
 
-### Deploy to Azure
+## Development Concepts
+
+You should be familiar with [how bots work](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-basics?view=azure-bot-service-4.0) (including [what a turn is](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-basics?view=azure-bot-service-4.0#defining-a-turn)) and [managing state](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-concept-state?view=azure-bot-service-4.0).
+
+| Term | Description |
+| -- | -- |
+| [Attachment](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-howto-add-media-attachments?view=azure-bot-service-4.0&tabs=javascript) | Method for attaching complex content schemas and adaptive cards. |
+| [Adaptive Cards]() | Adaptive Cards are platform-agnostic snippets of UI, authored in JSON, that apps and services can openly exchange. When delivered to a specific app, the JSON is transformed into native UI that with helps design and integration of light-weight UI in the Bot framework. |
+| [Dialog](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-concept-waterfall-dialogs?view=azure-bot-service-4.0) | Dialogs are a central concept in the SDK, providing ways to manage a long-running conversation with the user. A dialog performs a task that can represent part of or a complete conversational thread. It can span just one turn or many, and can span a short or long period of time.|
+| [LUIS]() | Language Understanding (LUIS) is a cloud-based conversational AI service that applies custom machine-learning intelligence to a user's conversational, natural language text to predict overall meaning, and pull out relevant, detailed information. |
+| [Prompts](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-concept-waterfall-dialogs?view=azure-bot-service-4.0#prompts) | Prompts, within the dialogs library, provide an easy way to ask the user for information and evaluate their response. For example for a number prompt, you specify the question or information you are asking for, and the prompt automatically checks to see if it received a valid number response. If it did, the conversation can continue; if it didn't, it will re-prompt the user for a valid answer. Behind the scenes, prompts are a two-step dialog. First, the prompt asks for input; second, it returns the valid value, or starts from the top with a reprompt. |
+| [Waterfall](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-concept-waterfall-dialogs?view=azure-bot-service-4.0) | A waterfall dialog is a specific implementation of a dialog that is commonly used to collect information from the user or guide the user through a series of tasks. Each step of the conversation is implemented as an asynchronous function that takes a waterfall step context (step) parameter. At each step, the bot prompts the user for input (or can begin a child dialog, but that it is often a prompt), waits for a response, and then passes the result to the next step. The result of the first function is passed as an argument into the next function, and so on. |
+
+## Testing
+
+### Unit-tests
+
+Unit tests are described using Mocha and Chai.
+
+`npm run tests`
+
+### Integration Tests
+
+No integration tests at this time.
+
+### Pipeline tests
+
+When deployed, the tests performed in `npm run tests` are triggered by Git pull requests as part of the Azure deployment pipeline.
+
+## Deploy to Azure
 
 For details on deploying to Azure resources, please see [Tooling > Dev environments](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/Publishing "Wiki article")
-
-## Accounts
-
-| Section | Overview |
-|--|--|
-| Github | You should already have a Github account... otherwise, how are you reading this? :) |
-| [Azure](https://portal.azure.com/ "Azure Portal") | Access to [Azure](https://portal.azure.com/ "Azure Portal") is provided by Microsoft SSO |
-| [Resource group](#accounts) | Gain access to [virtual-assistant-dev](https://portal.azure.com/#@014gc.onmicrosoft.com/resource/subscriptions/19bddd49-8e73-4699-930d-74baa7e5751e/resourceGroups/virtual-assistant-dev/overview) group, ask any Admin. This contains all dev resources included LUIS and Azure Bot services. |
-
- 
-
 
