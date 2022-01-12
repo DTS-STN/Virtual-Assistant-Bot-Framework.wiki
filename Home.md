@@ -18,6 +18,7 @@ If you would like to learn more about the project, please visit the [project des
 | [LUIS](./06-luis) | LUIS Language understanding                  | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 | [Adaptive Cards](./07-adaptive-cards) | Documents use of Adaptive Cards UI framework                  | ![draft status](https://img.shields.io/badge/Status-Draft-red) |
 | [DevOps & Publishing](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/08.-DevOps-&-Publishing) | Documents related to release and deployment                  |![draft status](https://img.shields.io/badge/Status-Draft-red)|
+| [Git workflow](https://github.com/DTS-STN/Virtual-Assistant-Bot-Framework/wiki/09.-Git-Workflow) | How to use Git as a team                 |![finalized status](https://img.shields.io/badge/Status-Finalized-green)|
 
 
 
